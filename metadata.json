@@ -1,0 +1,6 @@
+{
+  "name": "IRONCORE FITNESS",
+  "description": "Luxury dark-themed fitness club and athletic performance center offering strength training, CrossFit, personal coaching, and tailored membership plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
